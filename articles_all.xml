@@ -4,7 +4,7 @@
     <link href="https://wutheringwaves.kurogames.com/en/main/news/" rel="alternate" type="text/html"/>
     <link href="https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/articles_all.xml" rel="self" type="application/atom+xml"/>
     <id>urn:wutheringwaves:feed</id>
-    <updated>2026-11-23T10:50:58+00:00</updated>
+    <updated>2026-11-24T16:31:26+00:00</updated>
     <subtitle>Latest articles from Wuthering Waves</subtitle>
     <icon>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</icon>
     <logo>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</logo>
@@ -16,6 +16,23 @@
         <uri>https://wutheringwaves.kurogames.com</uri>
     </author>
     
+                <entry>
+                    <id>urn:article:5810</id>
+                    <title>Resonator Review | Voices of Azure Plume — Yangyang: Xuanling</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/5810" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p>Born the second daughter of a renowned musical family in Mingting, she is gentle yet strong, pure of heart and romantic, a lady who draws her sword in the name of justice. As a &#34;Votary of the Voice,&#34; she can commune with the Streams.</p>
+<p>Once an Outrider of the Midnight Rangers in Jinzhou, she now serves as an acting Xuan Watcher of Xuanfang Hold. Free as a breeze, bold in her chivalry, her life and her blade exist only to protect.</p>
+<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1795449600000/kda4mgsk45jb5la599-1795508467724.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1795449600000/4kkobqnisz0kmqb629-1795508590084.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1795449600000/zrfh6bq5v7hxaacf4z-1795508617483.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1795449600000/ayew87phzf0qaylz7g-1795508769468.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1795449600000/zwefttt60zhumpy3v0-1795508795354.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1795449600000/0822l3whw4jeqmm6qu-1795509160955.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1795449600000/2opyyxekezfbfognq2-1795509186406.png" /></p>]]></content>
+                    <published>2026-11-24T16:31:26+00:00</published>
+                    <updated>2026-11-24T16:31:26+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
                 <entry>
                     <id>urn:article:5799</id>
                     <title>Version 3.8 Story Cinematics Wallpaper</title>
