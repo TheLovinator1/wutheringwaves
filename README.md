@@ -11,6 +11,10 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 
 ## Articles
 
+- [[Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]](https://wutheringwaves.kurogames.com/en/main/news/detail/5830) [[json]](articles/5830.json)
+- [Resonator Review | Futures' Tithe — Hiyuki](https://wutheringwaves.kurogames.com/en/main/news/detail/5828) [[json]](articles/5828.json)
+- [Upcoming Events in Wuthering Waves Version 3.8](https://wutheringwaves.kurogames.com/en/main/news/detail/5813) [[json]](articles/5813.json)
+- [Resonator Review | Host of Harmony — Suisui](https://wutheringwaves.kurogames.com/en/main/news/detail/5811) [[json]](articles/5811.json)
 - [Resonator Review | Voices of Azure Plume — Yangyang: Xuanling](https://wutheringwaves.kurogames.com/en/main/news/detail/5810) [[json]](articles/5810.json)
 - [Version 3.8 Story Cinematics Wallpaper](https://wutheringwaves.kurogames.com/en/main/news/detail/5799) [[json]](articles/5799.json)
 - [Wuthering Waves Fan Creation Event "Lilies in a Dying Dream" is now live!](https://wutheringwaves.kurogames.com/en/main/news/detail/5788) [[json]](articles/5788.json)
