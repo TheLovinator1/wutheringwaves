@@ -11,6 +11,8 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 
 ## Articles
 
+- [Wuthering Waves Version Preview | Version 4.0 "Homebound, Into Twilight, Scars and All" Scheduled for Release on December 22nd (UTC+8)](https://wutheringwaves.kurogames.com/en/main/news/detail/5881) [[json]](articles/5881.json)
+- [Wuthering Waves x Cyberpunk: Edgerunners Collab Convene Rerun Overview](https://wutheringwaves.kurogames.com/en/main/news/detail/5878) [[json]](articles/5878.json)
 - [[Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]](https://wutheringwaves.kurogames.com/en/main/news/detail/5830) [[json]](articles/5830.json)
 - [Resonator Review | Futures' Tithe — Hiyuki](https://wutheringwaves.kurogames.com/en/main/news/detail/5828) [[json]](articles/5828.json)
 - [Upcoming Events in Wuthering Waves Version 3.8](https://wutheringwaves.kurogames.com/en/main/news/detail/5813) [[json]](articles/5813.json)
