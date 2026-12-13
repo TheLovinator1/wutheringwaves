@@ -4,7 +4,7 @@
     <link href="https://wutheringwaves.kurogames.com/en/main/news/" rel="alternate" type="text/html"/>
     <link href="https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/articles_all.xml" rel="self" type="application/atom+xml"/>
     <id>urn:wutheringwaves:feed</id>
-    <updated>2026-12-10T17:22:12+00:00</updated>
+    <updated>2026-12-11T21:41:49+00:00</updated>
     <subtitle>Latest articles from Wuthering Waves</subtitle>
     <icon>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</icon>
     <logo>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</logo>
@@ -16,6 +16,22 @@
         <uri>https://wutheringwaves.kurogames.com</uri>
     </author>
     
+                <entry>
+                    <id>urn:article:5899</id>
+                    <title>Post-Lament Anthropocene: Enemies — Collection of Small &amp; Medium Size Echoes in the New Federation: Sierra Buffalo</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/5899" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p>TDs shaped by the Storm Season, relics of a bygone era awakening once more, and human-made synthetic Tacet Discords all contribute to an ecosystem unique to the New Federation.</p>
+<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/rval5bze17ug0ruyt7-1796996686698.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/sbljjuee3v8iv7o0dp-1796996709265.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/ux35olbuy1enly4lly-1796996726361.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/80vjdyp5y6k9ho1ukx-1796996762862.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/k7qki9e27qwfvivq7y-1796996788728.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/jd8y3eg1p1l5pd9v66-1796996863285.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/cgfu2jlq9oy8gv9p3w-1796996886497.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/jsxxoijb20xm7mqpcp-1796996901291.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/sh00rj5gq9sozt27ro-1796996930048.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/74sym022ycwmwma847-1796996953172.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/7jukpp9jmohzpiuz7j-1796997025938.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/n137p9r8hakj59gtkc-1796997048875.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/yxwcn50l9j16j69l09-1796997078678.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/o7u1yagmdv0sxzljpr-1796997138237.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/0n9e8rxnyj0s0mj29a-1796997162845.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/f123rkwd95oezpbx02-1796997370760.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/d33ebhm826wa9wv3eq-1796997215321.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/yawlwfilkmj28ur03t-1796997252353.png" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/qbzj6kkc9o154il23r-1796997275659.png" /></p>]]></content>
+                    <published>2026-12-11T21:41:49+00:00</published>
+                    <updated>2026-12-11T21:41:49+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
                 <entry>
                     <id>urn:article:5881</id>
                     <title>Wuthering Waves Version Preview | Version 4.0 &#34;Homebound, Into Twilight, Scars and All&#34; Scheduled for Release on December 22nd (UTC+8)</title>

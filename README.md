@@ -11,6 +11,7 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 
 ## Articles
 
+- [Post-Lament Anthropocene: Enemies — Collection of Small & Medium Size Echoes in the New Federation: Sierra Buffalo](https://wutheringwaves.kurogames.com/en/main/news/detail/5899) [[json]](articles/5899.json)
 - [Wuthering Waves Version Preview | Version 4.0 "Homebound, Into Twilight, Scars and All" Scheduled for Release on December 22nd (UTC+8)](https://wutheringwaves.kurogames.com/en/main/news/detail/5881) [[json]](articles/5881.json)
 - [Wuthering Waves x Cyberpunk: Edgerunners Collab Convene Rerun Overview](https://wutheringwaves.kurogames.com/en/main/news/detail/5878) [[json]](articles/5878.json)
 - [[Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]](https://wutheringwaves.kurogames.com/en/main/news/detail/5830) [[json]](articles/5830.json)
