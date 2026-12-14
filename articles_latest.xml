@@ -4,7 +4,7 @@
     <link href="https://wutheringwaves.kurogames.com/en/main/news/" rel="alternate" type="text/html"/>
     <link href="https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/articles_latest.xml" rel="self" type="application/atom+xml"/>
     <id>urn:wutheringwaves:feed</id>
-    <updated>2026-12-11T21:41:49+00:00</updated>
+    <updated>2026-12-11T21:44:55+00:00</updated>
     <subtitle>Latest articles from Wuthering Waves</subtitle>
     <icon>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</icon>
     <logo>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</logo>
@@ -16,6 +16,22 @@
         <uri>https://wutheringwaves.kurogames.com</uri>
     </author>
     
+                <entry>
+                    <id>urn:article:5900</id>
+                    <title>New Resonance Mode Revealed | Tune Concord</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/5900" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p>Following the Version 4.0 update, a new Resonance Mode will become available for some Resonators: Tune Concord. Get a sneak peek now!</p>
+<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/e4zrewpf6bdffy1bx6-1796998285178.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/r0wgo0kz1anioevfrj-1796998309807.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/eoo9qfm8o834wn94wo-1796998329137.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/6xue2lkv3ib5nfgpj9-1796998345321.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1796918400000/ko6sewsj8v8pd2sup4-1796998362508.gif" /></p>]]></content>
+                    <published>2026-12-11T21:44:55+00:00</published>
+                    <updated>2026-12-11T21:44:55+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
                 <entry>
                     <id>urn:article:5899</id>
                     <title>Post-Lament Anthropocene: Enemies — Collection of Small &amp; Medium Size Echoes in the New Federation: Sierra Buffalo</title>
@@ -1403,22 +1419,6 @@
 <p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/ewhqz8yx3iwnb48es1-1794017197518.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/iexkaqp5y27ff2v3g1-1794017212963.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/j0vdincuavjd9r8hre-1794017295715.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/6sn16dv6mh0iue12id-1794017319797.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/2bhcfxpe06ykr4e1s5-1794017336070.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/xjuymgx7lw38hjpwux-1794017346061.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/u7z1g90i9csz1z5v29-1794017354741.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/gqgtnw0frcaa8kieu1-1794017362339.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/dkmc0ockbwl8k7t551-1794017373386.png" /></p>]]></content>
                     <published>2026-11-07T10:06:05+00:00</published>
                     <updated>2026-11-07T10:06:05+00:00</updated>
-                    <category term="Notice"/>
-                    <author>
-                        <name>Wuthering Waves</name>
-                        <email>wutheringwaves_ensupport@kurogames.com</email>
-                        <uri>https://wutheringwaves.kurogames.com</uri>
-                    </author>
-                </entry>
-        
-                <entry>
-                    <id>urn:article:5710</id>
-                    <title>Post-Lament Anthropocene: Stars Intertwined | Lily</title>
-                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/5710" rel="alternate" type="text/html"/>
-                    <content type="html"><![CDATA[<p>Just call me Lily. If something&#39;s weighing on you, know you can always confide in me.</p>
-<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793894400000/84eoue1x4qq27k4hfr-1793948487422.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793894400000/ia3mjviry92hlm0ucg-1793948513904.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793894400000/l8qio7r2uj2de42vzd-1793948947545.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793894400000/ygo6cpc0d1bt0198yp-1793949246004.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793894400000/yxpzw1ydoxdoeeztr3-1793960251738.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/w4ndvnf7vul319xx0c-1794018155716.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/4h0d4u4emxicsvt3dt-1794018251706.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/ml7w600ov3a6ugaq5w-1794018261297.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1793980800000/f7kqq1stsyp353p04i-1794018272459.gif" /></p>]]></content>
-                    <published>2026-11-06T15:17:24+00:00</published>
-                    <updated>2026-11-06T15:17:24+00:00</updated>
                     <category term="Notice"/>
                     <author>
                         <name>Wuthering Waves</name>
