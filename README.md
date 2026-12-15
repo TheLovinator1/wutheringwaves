@@ -11,6 +11,9 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 
 ## Articles
 
+- [Wuthering Waves Version 4.0 Update Maintenance Notice](https://wutheringwaves.kurogames.com/en/main/news/detail/5930) [[json]](articles/5930.json)
+- [Regarding Minimum Operating System Versions Supported for Wuthering Waves on iOS and Mac](https://wutheringwaves.kurogames.com/en/main/news/detail/5919) [[json]](articles/5919.json)
+- [New Vehicle Revealed | Strider Mechsuit](https://wutheringwaves.kurogames.com/en/main/news/detail/5903) [[json]](articles/5903.json)
 - [New Resonance Mode Revealed | Tune Concord](https://wutheringwaves.kurogames.com/en/main/news/detail/5900) [[json]](articles/5900.json)
 - [Post-Lament Anthropocene: Enemies — Collection of Small & Medium Size Echoes in the New Federation: Sierra Buffalo](https://wutheringwaves.kurogames.com/en/main/news/detail/5899) [[json]](articles/5899.json)
 - [Wuthering Waves Version Preview | Version 4.0 "Homebound, Into Twilight, Scars and All" Scheduled for Release on December 22nd (UTC+8)](https://wutheringwaves.kurogames.com/en/main/news/detail/5881) [[json]](articles/5881.json)

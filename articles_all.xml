@@ -4,7 +4,7 @@
     <link href="https://wutheringwaves.kurogames.com/en/main/news/" rel="alternate" type="text/html"/>
     <link href="https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/articles_all.xml" rel="self" type="application/atom+xml"/>
     <id>urn:wutheringwaves:feed</id>
-    <updated>2026-12-11T21:44:55+00:00</updated>
+    <updated>2026-12-14T19:53:38+00:00</updated>
     <subtitle>Latest articles from Wuthering Waves</subtitle>
     <icon>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</icon>
     <logo>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</logo>
@@ -16,6 +16,198 @@
         <uri>https://wutheringwaves.kurogames.com</uri>
     </author>
     
+                <entry>
+                    <id>urn:article:5930</id>
+                    <title>Wuthering Waves Version 4.0 Update Maintenance Notice</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/5930" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/cua91v3573k50wut7o-1797249521383.jpg" /></p>
+<p>Dear Rovers,</p>
+<p>To bring you exciting new content and a better gaming experience, we will soon be conducting the update maintenance for Version 4.0: Homebound, Into Twilight, Scars and All.</p>
+<p>During the maintenance, you will be unable to log in to the game, so please plan your time accordingly. Additionally, due to the large size of the update, we recommend updating the game while connected to a Wi-Fi network. We apologize for any inconvenience this may cause.</p>
+<p><strong>[Maintenance Time &amp; Compensation Details]</strong></p>
+<p><strong>✦Maintenance Time:</strong> <strong>2026-12-22 04:00 - 2026-12-22 11:00 (UTC+8)</strong></p>
+<p><strong>✦Maintenance Compensation: Astrite x300, Crystal Solvent x2</strong></p>
+<p><strong>✦Compensation Eligibility: Create a character and unlock the Mail feature before 2026-12-22 04:00 (UTC+8). The compensation will remain claimable until the next version update.</strong></p>
+<p><em>In the event that the maintenance is extended, the dev team will issue a follow-up notice and adjust the compensation accordingly.</em></p>
+<p><strong>[How to Update]</strong></p>
+<p><strong>Once the maintenance for the version update begins, you can follow the following instructions to update your client.</strong></p>
+<p>PC: Close the game, restart the launcher, and then click on &#34;Update.&#34;</p>
+<p>Android: Launch the game and follow the instructions in the update pop-up window to complete the update.</p>
+<p>iOS: Download/update the game in the App Store.</p>
+<p>Mac: Download/update the game in the App Store.</p>
+<p>PS5™: Open the home screen &gt; Select Wuthering Waves &gt; Press the OPTIONS button to Check for Update</p>
+<p>XBOX Series X|S: Open the home screen &gt; Select My games &amp; apps &gt; Go to Manage Updates to Find Wuthering Waves &gt; Update the game.</p>
+<p>XBOX PC: Open the XBOX app &gt; Select My Library &gt; Select Wuthering Waves and open the Manage screen &gt; Go to the Files tab and select Check for Update.</p>
+<p><strong>[Pre-download]</strong></p>
+<p><strong>✦Pre-download Start Time:</strong> <strong>2026-12-20 10:00 (UTC+8)</strong></p>
+<p><strong>✦Required Pre-download Storage Space (for HD Resources)</strong></p>
+<p><strong>PC: 56 GB (Actual package size: 31 GB)</strong></p>
+<p><strong>Android/iOS: 22 GB (Actual package size: 20 GB)</strong></p>
+<p><em>The storage space requirements listed above are for HD resources. Other resource tiers may require a different amount of space. Please check the pre-download confirmation screen for details. Please note that pre-download may not be possible if your device does not have enough spare storage space.</em></p>
+<p><em>To ensure there is sufficient storage space for resource integration during the update maintenance, a certain amount of space must be reserved. After the update maintenance is complete, the extra space used for the resources merging process will be automatically freed up.</em></p>
+<h1>How to Pre-download</h1>
+<p>PC: When pre-download for the latest version becomes available, &#34;New Version Pre-download&#34; appears below the &#34;Start&#34; button on the launcher interface. Select this option to pre-download the resources.</p>
+<p>Android/iOS: When pre-download for the latest version becomes available, press the &#34;Pre-download&#34; button, either on the title screen after a successful login or on the in-game Terminal page, and confirm to pre-download the resources.</p>
+<p><em>You can continue playing the game while the pre-downloading process is ongoing. The process can be paused at any time. Whether it is complete or not, the update maintenance will speed up to a certain degree when initiated.</em></p>
+<p><em>Please ensure that you have a stable network connection during the pre-downloading process.</em></p>
+<hr />
+<p><strong>[Version 4.0 Preview]</strong></p>
+<p><strong>[New Resonators]</strong></p>
+<p><strong>5-Star Resonator: Anna (Fusion/Rectifier)</strong></p>
+<p><strong>※Obtainable through the [Night Drowned in Crimson] Featured Resonator Convene.</strong></p>
+<p><strong>5-Star Resonator: Lucielle (Spectro/Pistols)</strong></p>
+<p><strong>※Obtainable through the [Aubade of Sands and Tears] Featured Resonator Convene.</strong></p>
+<p><strong>[New Weapons]</strong></p>
+<p><strong>5-Star Weapon: Nightmare&#39;s Desire (Rectifier)</strong></p>
+<p><strong>※Obtainable through the [Nightmare&#39;s Desire] Featured Weapon Convene.</strong></p>
+<p><strong>5-Star Weapon: Meow (Pistols)</strong></p>
+<p><strong>※Obtainable through the [Meow] Featured Weapon Convene.</strong></p>
+<p><strong>4-Star Weapon: Old Fang (Broadblade)</strong></p>
+<p><strong>※Obtainable by completing the Tales Quest &#34;Dust on the Old Trail.&#34;</strong></p>
+<p><strong>[New Area]</strong></p>
+<p><strong>Sierra Buffalo</strong></p>
+<p><strong>Area includes: Lawless Zone, Dust Plains, Saltcoral Springs, South Sierra Buffalo, Archspring Depths, Abyssal Sands, Sunken Deep</strong></p>
+<p><strong>※Reach the location during Main Quest Chapter V Act I &#34;Rustbone&#39;s Plaint.&#34;</strong></p>
+<p><strong>[New Echoes]</strong></p>
+<p><strong>Ceto, Polemos, Wreckborn Siren, Wreckborn Siren: Fractured, Wreck Shark, Wreck Shark: Blast, Wreck Shark: Swift, Iron Roar, Iron Roar: Fractured, Ibar V2: Laser, Ibar V2: Blast, Spiny Saucer, Boomie Zoomie, Boomie Zoomie: Fractured, Mirabelle MBD-01, Deep Digger, Scavenging Miner, R8-DIO LDR600, and one new COST 4 Echo</strong></p>
+<p><strong>New Sonata Effects: Vow for Tomorrow (5pcs Set), Thorns of Ambition (5pcs Set)</strong></p>
+<p><strong>New Tacet Field: Lawless Zone Tacet Field</strong></p>
+<p><strong>New Tacet Discord Nest: Dust Plains Tacet Discord Nest</strong></p>
+<p><strong>[New Stories]</strong></p>
+<p><strong>Main Quest Chapter V Act I: Rustbone&#39;s Plaint</strong></p>
+<p><strong>Tales Quest: Dust on the Old Trail</strong></p>
+<p><strong>Exploration Quest: The Sea with a Heart at Peace</strong></p>
+<p><strong>Exploration Quest: Before the Storm Season</strong></p>
+<p><strong>Exploration Quest: The Clamor Beneath the Ruins</strong></p>
+<p><strong>[New Features]</strong></p>
+<p><strong>New Vehicle: Strider Mechsuit</strong></p>
+<p><strong>New Resonance Mode: Tune Concord</strong></p>
+<p><strong>[Gameplay Optimizations]</strong></p>
+<p><strong>New Main Quest Fast Track Event: Next Stop - New Federation</strong></p>
+<p><strong>New feature: Chronicle</strong></p>
+<p><strong>New theme for 2027 Birthday feature</strong></p>
+<p><strong>Updated Journey Log</strong></p>
+<p><strong>Updated Path of Growth</strong></p>
+<p><strong>[Other Optimizations]</strong></p>
+<p><strong>Applied resource compression technology for the game client on PS, XBOX, and Mac</strong></p>
+<p><strong>Added support for Categorized Resource Downloads and Resource Cleanup on Mac</strong></p>
+<p><strong>Optimized controls for Controller mode</strong></p>
+<p><strong>Optimized shader compilation on mobile; added support for Frame Generation on iOS</strong></p>
+<p><strong>Improved the game&#39;s smoothness across all platforms</strong></p>
+<p><strong>[New Challenges]</strong></p>
+<p><strong>New &#34;Tactical Hologram: Shadow Reel&#34; Challenge: Thousand-Puppet Pavilion - Abyssal Wails</strong></p>
+<p><strong>3rd Endstate Matrix Cycle: Versions 4.0 - 4.4</strong></p>
+<p><strong>[Other New Content]</strong></p>
+<p><strong>Mechsuit Liveries: Custom Livery - First Light, Custom Livery - Silence</strong></p>
+<p><strong>Weapon Projection: Projection - Yesterday No More</strong></p>
+<p><strong>Sigils: Past the Endstate - Nightmare&#39;s End, Goldrunner Legend</strong></p>
+<p><strong>Phantom Echoes: Phantom - Wreck Shark, Phantom - Wreckborn Siren</strong></p>
+<p><strong>Titles: Echo of Dedication, Fate in Your Grasp, Absolute Synchronization, Relentless Battle Shade</strong></p>
+<p><strong>Accessory: A Wish Set in Starlight (※Exclusive to 2027 birthday feature)</strong></p>
+<p><strong>[New Merch]</strong></p>
+<p><strong>Accessories: Anna - Crown of Silver Thorns, Lucielle - Sleepy Cat</strong></p>
+<p><strong>Mechsuit Weapon: Edge of Crimson Desire</strong></p>
+<p><strong>Mechsuit Livery: Custom Livery - Crimson Desire</strong></p>
+<p><strong>[Special Events]</strong></p>
+<p><strong>[Square Up: Game of Fate] Leisure Event</strong></p>
+<p><strong>[Buffalo Gold Rush] Area Exploration Event</strong></p>
+<p><strong>[New Fed, Old Scars] Photo Collection Event</strong></p>
+<p><strong>[Traces of the Past] Leisure Event</strong></p>
+<p><strong>[Sync Simulation] Combat Event</strong></p>
+<p><strong>[Beyond the Waves: Sierra Buffalo] Featured Exploration Event</strong></p>
+<p><strong>[Gifts of Wilderness] 7-Day Login Event</strong></p>
+<p><strong>[Dream in the Shell] Limited-Time Login Event</strong></p>
+<p><strong>[Collab Convene Rerun]</strong></p>
+<p><strong>[Dreaming Upon the Moon] Collab Resonator Convene</strong></p>
+<p><strong>[Rekindled Embers of Rage] Collab Resonator Convene</strong></p>
+<p><strong>[Spectral Trigger] Collab Weapon Convene</strong></p>
+<p><strong>[Skull Thrasher] Collab Weapon Convene</strong></p>
+<p><strong>※The Sweetdream Tuning event will become available again when the Collab Convene Rerun opens. For details about the event, please refer to the relevant in-game info.</strong></p>
+<p><strong>[Web Event]</strong></p>
+<p><strong>Back to Solaris</strong></p>
+<p><strong>[Special Mail]</strong></p>
+<p><strong>Behold, New Federation&#39;s Tomorrow!</strong></p>
+<p><em>For more details on the new content, optimizations, and bug fixes coming to the game in Version 4.0, please stay tuned for the upcoming release notes.</em></p>
+<hr />
+<p><strong>[Device Requirements]</strong></p>
+<p>To ensure a smooth installation and gaming experience, please refer to the following requirements:</p>
+<ol>
+<li>Minimum</li>
+</ol>
+<p>Android: [System] Android 7.0 or later; [Processor] Snapdragon 835, MediaTek G71/72 or processors of better/equivalent performance; [RAM] 4 GB or more</p>
+<p>iOS: [System] iOS 15 or later; [Model] iPhone 11 or newer, iPad with A13 Bionic or processors of better/equivalent performance; [RAM] 4 GB or more</p>
+<p>Mac: [System] macOS 15.0 or later; [Model] m1 or newer; [RAM] 16 GB or more</p>
+<p>PC: [System] Windows 10 64-bit; [CPU] Intel I5 (9th Gen)/Ryzen 2700; [GPU] Geforce 1060/RX570/Intel ARC A380, [RAM] 16 GB or more</p>
+<ol start="2">
+<li>Recommended</li>
+</ol>
+<p>Android: [System] Android 7.0 or later; [Processor] Snapdragon 8 Gen1+/Gen2/Gen3 or MediaTek processors of better/equivalent performance; [RAM] 6 GB or more</p>
+<p>iOS: [System] iOS 15 or later; [Model] iPhone 13 or newer, iPad with A15 Bionic or processors of better/equivalent performance; [RAM] 6 GB or more</p>
+<p>Mac: [System] macOS 15.0 or later; [Model] m3 or newer; [RAM] 16 GB or more</p>
+<p>PC: [System] Windows 10 64-bit; [CPU] Intel I7 (9th Gen)/Ryzen 3700, [GPU] Geforce 2060/RX5700XT/Intel ARC A750; [RAM] 16 GB or more</p>
+<ol start="3">
+<li>Required Storage Space</li>
+</ol>
+<p>Android/iOS: 65 GB</p>
+<p>Mac: 115 GB</p>
+<p>PC: 115 GB; it&#39;s recommended to install the game on an SSD.</p>
+<p>PS5™: Please make sure your device has sufficient available storage to complete the update successfully.</p>
+<p>XBOX Series X|S|PC: Please make sure your device has sufficient available storage to complete the update successfully.</p>
+<ol start="4">
+<li>Controller Support</li>
+</ol>
+<p>Wuthering Waves currently supports the following controllers on Mobile:</p>
+<p>Wireless Controllers: Xbox series, Xbox Elite series, DualShock®4, DualSense®, DualSense Edge™</p>
+<p>Wuthering Waves currently supports the following controllers on Mac:</p>
+<p>Wired/Wireless Controllers: Xbox series, Xbox Elite series, DualShock®4, DualSense®, DualSense Edge™</p>
+<p>Wuthering Waves currently supports the following controllers on PC:</p>
+<p>Wired/Wireless Controllers: Xbox series, Xbox Elite series, DualSense®, DualSense Edge™</p>
+<p>Wired Controllers: DualShock®4</p>
+<p><em>When you connect any other controller that supports multiple input modes to a PC, it is recommended that you set the controller to XInput mode for the best experience.</em></p>]]></content>
+                    <published>2026-12-14T19:53:38+00:00</published>
+                    <updated>2026-12-14T19:53:38+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
+                <entry>
+                    <id>urn:article:5919</id>
+                    <title>Regarding Minimum Operating System Versions Supported for Wuthering Waves on iOS and Mac</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/5919" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p>Dear Rovers,</p>
+<p>In accordance with the latest policies regarding iOS and Mac, starting from Version 4.0, the minimum operating system versions supported for Wuthering Waves on these platforms will be iOS 15.0 and macOS 15.0. Lower OS versions will no longer be supported.</p>
+<p>Devices with operating system versions lower than the minimum supported version may be unable to launch Wuthering Waves. If you encounter startup errors or related issues, please update your operating system to the minimum supported version or higher.</p>
+<p>Thank you for your support. We will keep striving to bring you a better gaming experience.</p>]]></content>
+                    <published>2026-12-14T17:33:31+00:00</published>
+                    <updated>2026-12-14T17:33:31+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
+                <entry>
+                    <id>urn:article:5903</id>
+                    <title>New Vehicle Revealed | Strider Mechsuit</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/5903" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p>You&#39;ll unlock the all-new Strider Mechsuit on your adventures in the New Federation. Here&#39;s what it can do!</p>
+<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/35xnmsljvaer4k5p6d-1797216070455.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/3eatjoop9p5b89mvwu-1797216085304.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/b78yr5dh2hwk51vkb1-1797216105739.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/qc6o1vo3zx2thslfts-1797216118534.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/3q5forifflke8c2d47-1797216137991.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/aiv9j4l79wgos5cg3h-1797216182594.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/60y7qbul733ybup4v9-1797216203465.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/f19uhizkp9uzrl8wb6-1797216219701.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/qeoo4i30jwuweyn3p6-1797216235387.gif" /></p>]]></content>
+                    <published>2026-12-14T10:46:11+00:00</published>
+                    <updated>2026-12-14T10:46:11+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
                 <entry>
                     <id>urn:article:5900</id>
                     <title>New Resonance Mode Revealed | Tune Concord</title>
