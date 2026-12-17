@@ -11,6 +11,7 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 
 ## Articles
 
+- [Post-Lament Anthropocene: Stars Intertwined | Anna](https://wutheringwaves.kurogames.com/en/main/news/detail/5947) [[json]](articles/5947.json)
 - [New Region Preview I | New Federation: Sierra Buffalo, Coming Soon!](https://wutheringwaves.kurogames.com/en/main/news/detail/5937) [[json]](articles/5937.json)
 - [Wuthering Waves Version 4.0 Update Maintenance Notice](https://wutheringwaves.kurogames.com/en/main/news/detail/5930) [[json]](articles/5930.json)
 - [Regarding Minimum Operating System Versions Supported for Wuthering Waves on iOS and Mac](https://wutheringwaves.kurogames.com/en/main/news/detail/5919) [[json]](articles/5919.json)

@@ -4,7 +4,7 @@
     <link href="https://wutheringwaves.kurogames.com/en/main/news/" rel="alternate" type="text/html"/>
     <link href="https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/articles_all.xml" rel="self" type="application/atom+xml"/>
     <id>urn:wutheringwaves:feed</id>
-    <updated>2026-12-15T12:27:33+00:00</updated>
+    <updated>2026-12-16T09:57:32+00:00</updated>
     <subtitle>Latest articles from Wuthering Waves</subtitle>
     <icon>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</icon>
     <logo>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</logo>
@@ -16,6 +16,22 @@
         <uri>https://wutheringwaves.kurogames.com</uri>
     </author>
     
+                <entry>
+                    <id>urn:article:5947</id>
+                    <title>Post-Lament Anthropocene: Stars Intertwined | Anna</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/5947" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p>&#34;Flowers bloom and fall, but desire springs eternal. Will you take my hand and dance with me?&#34;—Anna</p>
+<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/hs2sg3ip036td9il74-1797386055256.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/5yu2lsf2282se8gk2k-1797386070923.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/w2diviywqhrssnpjc8-1797386085315.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/ltmvtnbs9ay7j634vt-1797386104070.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/pf702i75f60pvzjmgz-1797386128257.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/h2dbsptlu66p0bdya8-1797401354388.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/yufdmm35g6s2y6akgt-1797401374599.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/31fle3qg6i6gfmblw3-1797401390271.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/0vgu2aigtsrooiq5ul-1797401407602.gif" /></p>]]></content>
+                    <published>2026-12-16T09:57:32+00:00</published>
+                    <updated>2026-12-16T09:57:32+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
                 <entry>
                     <id>urn:article:5937</id>
                     <title>New Region Preview I | New Federation: Sierra Buffalo, Coming Soon!</title>
