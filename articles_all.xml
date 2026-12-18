@@ -4,7 +4,7 @@
     <link href="https://wutheringwaves.kurogames.com/en/main/news/" rel="alternate" type="text/html"/>
     <link href="https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/articles_all.xml" rel="self" type="application/atom+xml"/>
     <id>urn:wutheringwaves:feed</id>
-    <updated>2026-12-16T09:57:32+00:00</updated>
+    <updated>2026-12-16T21:43:05+00:00</updated>
     <subtitle>Latest articles from Wuthering Waves</subtitle>
     <icon>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</icon>
     <logo>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</logo>
@@ -16,6 +16,25 @@
         <uri>https://wutheringwaves.kurogames.com</uri>
     </author>
     
+                <entry>
+                    <id>urn:article:5964</id>
+                    <title>Profile Reveal | Crimson Ravine—Anna</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/5964" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p>Loading Data&gt;&gt;&gt;</p>
+<h1>Anna</h1>
+<p>Mistress of Old Eden. A figure of gray who walks between black and white.</p>
+<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797436800000/4alpve2s5c08ltkg8t-1797477242875.jpg" /></p>
+<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/q01bxlk888ytfrma11-1797428647517.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/3mh1y2eifqwczok8ah-1797428663532.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/lj2r896jbziopih9x8-1797428681724.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/ozg351mqu6htok2dwr-1797428921171.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/i1ux5zd4nczpq13cp6-1797429354290.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/krsl3djz4phrnlmjde-1797429000942.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/leioamcaz2kkfn5mu7-1797429046737.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/vqq9af3qawipk5alsg-1797429083276.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/w4pw22xjc2b09vzzr1-1797429112668.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/md81ido9z6277jpl5s-1797429132000.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797350400000/qfr36zts15wk72ul04-1797429167309.jpg" /></p>]]></content>
+                    <published>2026-12-16T21:43:05+00:00</published>
+                    <updated>2026-12-16T21:43:05+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
                 <entry>
                     <id>urn:article:5947</id>
                     <title>Post-Lament Anthropocene: Stars Intertwined | Anna</title>

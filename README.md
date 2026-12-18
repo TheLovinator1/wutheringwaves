@@ -11,6 +11,7 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 
 ## Articles
 
+- [Profile Reveal | Crimson Ravine—Anna](https://wutheringwaves.kurogames.com/en/main/news/detail/5964) [[json]](articles/5964.json)
 - [Post-Lament Anthropocene: Stars Intertwined | Anna](https://wutheringwaves.kurogames.com/en/main/news/detail/5947) [[json]](articles/5947.json)
 - [New Region Preview II | New Federation: Sierra Buffalo, Coming Soon!](https://wutheringwaves.kurogames.com/en/main/news/detail/5945) [[json]](articles/5945.json)
 - [New Region Preview I | New Federation: Sierra Buffalo, Coming Soon!](https://wutheringwaves.kurogames.com/en/main/news/detail/5937) [[json]](articles/5937.json)
