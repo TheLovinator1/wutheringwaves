@@ -11,7 +11,10 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 
 ## Articles
 
+- [Wuthering Waves Update Content | Version 4.0 "Homebound, Into Twilight, Scars and All" Planned for Release on December 22nd (UTC+8)](https://wutheringwaves.kurogames.com/en/main/news/detail/6015) [[json]](articles/6015.json)
 - [Profile Reveal | Crimson Ravine—Anna](https://wutheringwaves.kurogames.com/en/main/news/detail/5964) [[json]](articles/5964.json)
+- [Resonator Review | Fury-Type Arsenal—Rebecca](https://wutheringwaves.kurogames.com/en/main/news/detail/5958) [[json]](articles/5958.json)
+- [Resonator Review | Xeno-Domain Hacking—Lucy](https://wutheringwaves.kurogames.com/en/main/news/detail/5957) [[json]](articles/5957.json)
 - [New Challenge Cycle for "Endstate Matrix" Coming Soon!](https://wutheringwaves.kurogames.com/en/main/news/detail/5956) [[json]](articles/5956.json)
 - [Post-Lament Anthropocene: Stars Intertwined | Anna](https://wutheringwaves.kurogames.com/en/main/news/detail/5947) [[json]](articles/5947.json)
 - [New Region Preview II | New Federation: Sierra Buffalo, Coming Soon!](https://wutheringwaves.kurogames.com/en/main/news/detail/5945) [[json]](articles/5945.json)
