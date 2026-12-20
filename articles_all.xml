@@ -4,7 +4,7 @@
     <link href="https://wutheringwaves.kurogames.com/en/main/news/" rel="alternate" type="text/html"/>
     <link href="https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/articles_all.xml" rel="self" type="application/atom+xml"/>
     <id>urn:wutheringwaves:feed</id>
-    <updated>2026-12-18T21:26:34+00:00</updated>
+    <updated>2026-12-19T00:14:26+00:00</updated>
     <subtitle>Latest articles from Wuthering Waves</subtitle>
     <icon>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</icon>
     <logo>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</logo>
@@ -16,6 +16,22 @@
         <uri>https://wutheringwaves.kurogames.com</uri>
     </author>
     
+                <entry>
+                    <id>urn:article:6025</id>
+                    <title>Resonator Review | Guiding Starlance—Aemeath</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/6025" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p>Once an Exostrider Synchronist of Rabelle College, she is now a digital ghost who sings quietly amongst stars.</p>
+<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/no09ricbwiynktlrxl-1797646195492.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/6byqiwo1rr6bzdfd2e-1797646214593.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/0lourr26zpbbhi3fri-1797646235668.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/g0eh2wedxlceoqq6pf-1797646261203.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/jhsujqnrrpk4p7u4n0-1797646281385.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/thk8nqtstj475hq1al-1797646304351.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797609600000/3ylm1f7329i1zorj2k-1797646340530.jpg" /></p>]]></content>
+                    <published>2026-12-19T00:14:26+00:00</published>
+                    <updated>2026-12-19T00:14:26+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
                 <entry>
                     <id>urn:article:6015</id>
                     <title>Wuthering Waves Update Content | Version 4.0 &#34;Homebound, Into Twilight, Scars and All&#34; Planned for Release on December 22nd (UTC+8)</title>

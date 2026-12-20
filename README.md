@@ -11,6 +11,7 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 
 ## Articles
 
+- [Resonator Review | Guiding Starlance—Aemeath](https://wutheringwaves.kurogames.com/en/main/news/detail/6025) [[json]](articles/6025.json)
 - [Wuthering Waves Update Content | Version 4.0 "Homebound, Into Twilight, Scars and All" Planned for Release on December 22nd (UTC+8)](https://wutheringwaves.kurogames.com/en/main/news/detail/6015) [[json]](articles/6015.json)
 - [Profile Reveal | Crimson Ravine—Anna](https://wutheringwaves.kurogames.com/en/main/news/detail/5964) [[json]](articles/5964.json)
 - [Resonator Review | Fury-Type Arsenal—Rebecca](https://wutheringwaves.kurogames.com/en/main/news/detail/5958) [[json]](articles/5958.json)
