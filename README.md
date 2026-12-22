@@ -12,6 +12,7 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 ## Articles
 
 - [Event Preview | [Square Up: Game of Fate] Leisure Event, Coming Soon!](https://wutheringwaves.kurogames.com/en/main/news/detail/6043) [[json]](articles/6043.json)
+- [Patch Notes for Version 4.0: Homebound, Into Twilight, Scars and All](https://wutheringwaves.kurogames.com/en/main/news/detail/6037) [[json]](articles/6037.json)
 - [Wuthering Waves Fan Creation Event Winners Reveal](https://wutheringwaves.kurogames.com/en/main/news/detail/6035) [[json]](articles/6035.json)
 - [[Version 4.0 Featured Resonator/Weapon Convene: Phase Ⅰ]](https://wutheringwaves.kurogames.com/en/main/news/detail/6027) [[json]](articles/6027.json)
 - [Resonator Review | Astral Mapping—Mornye](https://wutheringwaves.kurogames.com/en/main/news/detail/6026) [[json]](articles/6026.json)
