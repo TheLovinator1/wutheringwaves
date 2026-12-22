@@ -11,6 +11,8 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 
 ## Articles
 
+- [V4.0 Wuthering Waves Battle Rush](https://wutheringwaves.kurogames.com/en/main/news/detail/6055) [[json]](articles/6055.json)
+- [Wuthering Waves Fan Creation Event "Homebound, Into Twilight, Scars and All" is now live!](https://wutheringwaves.kurogames.com/en/main/news/detail/6053) [[json]](articles/6053.json)
 - [Event Preview | [Square Up: Game of Fate] Leisure Event, Coming Soon!](https://wutheringwaves.kurogames.com/en/main/news/detail/6043) [[json]](articles/6043.json)
 - [Patch Notes for Version 4.0: Homebound, Into Twilight, Scars and All](https://wutheringwaves.kurogames.com/en/main/news/detail/6037) [[json]](articles/6037.json)
 - [Wuthering Waves Fan Creation Event Winners Reveal](https://wutheringwaves.kurogames.com/en/main/news/detail/6035) [[json]](articles/6035.json)
