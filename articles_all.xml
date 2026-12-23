@@ -4,7 +4,7 @@
     <link href="https://wutheringwaves.kurogames.com/en/main/news/" rel="alternate" type="text/html"/>
     <link href="https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/articles_all.xml" rel="self" type="application/atom+xml"/>
     <id>urn:wutheringwaves:feed</id>
-    <updated>2026-12-21T18:51:26+00:00</updated>
+    <updated>2026-12-22T16:21:28+00:00</updated>
     <subtitle>Latest articles from Wuthering Waves</subtitle>
     <icon>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</icon>
     <logo>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</logo>
@@ -16,6 +16,22 @@
         <uri>https://wutheringwaves.kurogames.com</uri>
     </author>
     
+                <entry>
+                    <id>urn:article:6069</id>
+                    <title>Post-Lament Anthropocene: Enemies—Ceto</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/6069" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p>A large Tacet Discord resembling a Glaucoros, but actually a Bioform made up of Remnant Creatures.</p>
+<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/5j880tqh0tqqeutzdk-1797927362881.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/dwwnl38obtfwi0wbi0-1797927417487.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/t9il3osr8u7tw655p9-1797927436843.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/jyy7ty6lmx9y85f4p0-1797927460205.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/mimoc7dmwrkj0zrg6o-1797927477196.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/b4iml1l278x59e02rl-1797927493180.gif" /></p>]]></content>
+                    <published>2026-12-22T16:21:28+00:00</published>
+                    <updated>2026-12-22T16:21:28+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
                 <entry>
                     <id>urn:article:6055</id>
                     <title>V4.0 Wuthering Waves Battle Rush</title>
