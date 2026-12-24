@@ -11,6 +11,7 @@ Stay updated with the latest Wuthering Waves news through these RSS feeds:
 
 ## Articles
 
+- [Post-Lament Anthropocene: Enemies—Polemos](https://wutheringwaves.kurogames.com/en/main/news/detail/6070) [[json]](articles/6070.json)
 - [Post-Lament Anthropocene: Enemies—Ceto](https://wutheringwaves.kurogames.com/en/main/news/detail/6069) [[json]](articles/6069.json)
 - [V4.0 Wuthering Waves Battle Rush](https://wutheringwaves.kurogames.com/en/main/news/detail/6055) [[json]](articles/6055.json)
 - [Wuthering Waves Fan Creation Event "Homebound, Into Twilight, Scars and All" is now live!](https://wutheringwaves.kurogames.com/en/main/news/detail/6053) [[json]](articles/6053.json)

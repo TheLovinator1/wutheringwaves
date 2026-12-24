@@ -4,7 +4,7 @@
     <link href="https://wutheringwaves.kurogames.com/en/main/news/" rel="alternate" type="text/html"/>
     <link href="https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/articles_latest.xml" rel="self" type="application/atom+xml"/>
     <id>urn:wutheringwaves:feed</id>
-    <updated>2026-12-22T16:21:28+00:00</updated>
+    <updated>2026-12-22T16:25:52+00:00</updated>
     <subtitle>Latest articles from Wuthering Waves</subtitle>
     <icon>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</icon>
     <logo>https://raw.githubusercontent.com/TheLovinator1/wutheringwaves/refs/heads/master/logo.png</logo>
@@ -16,6 +16,22 @@
         <uri>https://wutheringwaves.kurogames.com</uri>
     </author>
     
+                <entry>
+                    <id>urn:article:6070</id>
+                    <title>Post-Lament Anthropocene: Enemies—Polemos</title>
+                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/6070" rel="alternate" type="text/html"/>
+                    <content type="html"><![CDATA[<p>An aggregate of the lingering frequencies of those who died in the Resonator War, manifesting in a form assembled from cold weaponry.</p>
+<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/plt0fgfn77ysk2vy3z-1797927805626.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/o3stnqyug4mlu8kybo-1797927821676.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/jzz2xs940qg16ou9d0-1797927839082.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/7w161oe46uh5q0qxm0-1797927865922.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/v2v4qex6n3fhzdvmzp-1797927887004.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797868800000/cxtn7eatjn1qmyjxda-1797927905244.gif" /></p>]]></content>
+                    <published>2026-12-22T16:25:52+00:00</published>
+                    <updated>2026-12-22T16:25:52+00:00</updated>
+                    <category term="Notice"/>
+                    <author>
+                        <name>Wuthering Waves</name>
+                        <email>wutheringwaves_ensupport@kurogames.com</email>
+                        <uri>https://wutheringwaves.kurogames.com</uri>
+                    </author>
+                </entry>
+        
                 <entry>
                     <id>urn:article:6069</id>
                     <title>Post-Lament Anthropocene: Enemies—Ceto</title>
@@ -1397,22 +1413,6 @@
 <p>Thank you for your support. We will keep striving to bring you a better gaming experience.</p>]]></content>
                     <published>2026-12-14T17:33:31+00:00</published>
                     <updated>2026-12-14T17:33:31+00:00</updated>
-                    <category term="Notice"/>
-                    <author>
-                        <name>Wuthering Waves</name>
-                        <email>wutheringwaves_ensupport@kurogames.com</email>
-                        <uri>https://wutheringwaves.kurogames.com</uri>
-                    </author>
-                </entry>
-        
-                <entry>
-                    <id>urn:article:5903</id>
-                    <title>New Vehicle Revealed | Strider Mechsuit</title>
-                    <link href="https://wutheringwaves.kurogames.com/en/main/news/detail/5903" rel="alternate" type="text/html"/>
-                    <content type="html"><![CDATA[<p>You&#39;ll unlock the all-new Strider Mechsuit on your adventures in the New Federation. Here&#39;s what it can do!</p>
-<p><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/35xnmsljvaer4k5p6d-1797216070455.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/3eatjoop9p5b89mvwu-1797216085304.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/b78yr5dh2hwk51vkb1-1797216105739.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/qc6o1vo3zx2thslfts-1797216118534.gif" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/3q5forifflke8c2d47-1797216137991.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/aiv9j4l79wgos5cg3h-1797216182594.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/60y7qbul733ybup4v9-1797216203465.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/f19uhizkp9uzrl8wb6-1797216219701.jpg" /><img alt="" src="https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/qeoo4i30jwuweyn3p6-1797216235387.gif" /></p>]]></content>
-                    <published>2026-12-14T10:46:11+00:00</published>
-                    <updated>2026-12-14T10:46:11+00:00</updated>
                     <category term="Notice"/>
                     <author>
                         <name>Wuthering Waves</name>
